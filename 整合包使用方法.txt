@@ -1,0 +1,36 @@
+
+# index-tts2 一键整合包
+
+
+
+
+## 使用方法
+
+1. 下载解压
+2. 双击`双击启动.bat`
+3. 第一次启动会自动创建python环境、安装依赖、下载 index-tts2模型，用时可能从几分钟到几十分钟，请耐心等待
+
+![](https://pvtr2.pyvideotrans.com/1757555342996_image.png)
+
+
+
+如果最终窗口底部显示如下图，说明成功.
+![](https://pvtr2.pyvideotrans.com/1757555245090_Snipaste_2025-09-10_14-06-22.png)
+
+
+
+如果最终出现`Error:` 如下图字样，则失败，请关闭窗口重新打开
+![](https://pvtr2.pyvideotrans.com/1757555246399_3.png)
+
+
+
+4. 成功后，将自动在浏览器中打开地址`http://127.0.0.1:7860`
+
+![](https://pvtr2.pyvideotrans.com/1757555427297_image.png)
+
+
+## 下载源地址
+
+默认从  modelscope.cn 下载模型，如果你希望从 huggingface 下载，则打开 `webui.py`文件，找到第 53 行，将紧接着的4行代码前的`#`符号删掉，然后删掉 后续的3行代码，即可。如图
+
+![](https://pvtr2.pyvideotrans.com/1757555601819_image.png)

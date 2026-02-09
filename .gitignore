@@ -1,0 +1,103 @@
+# Development Tools.
+.mypy_cache/
+.ruff_cache/
+__pycache__/
+.idea/
+.vscode/
+
+# Environments.
+.venv*/
+venv*/
+conda_env*/
+
+# Python Bytecode.
+*.py[cod]
+
+# Distribution/Packaging.
+/build/
+/dist/
+*.egg-info/
+.pypirc
+
+# Operating System Junk.
+*.DS_Store
+Thumbs.db
+desktop.ini
+
+# IndexTTS.
+/cache/
+/checkpoints/*
+!/checkpoints/*.yaml
+!/checkpoints/README.md
+/outputs/
+
+# Large files and directories
+/ffmpeg/
+/说话人识别音频/
+*.7z
+*.zip
+*.rar
+*.tar.gz
+
+# Project-specific
+/logs/
+/archive/
+/prompts/
+/video.project.*
+*.log
+
+# Audio and Video files
+*.wav
+*.mp3
+*.mp4
+*.avi
+*.mkv
+*.flac
+*.ogg
+*.m4a
+
+# IDE and Editor
+*.swp
+*.swo
+*~
+.project
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# Build artifacts
+/bin/
+/obj/
+*.dll
+*.exe
+*.pdb
+*.so
+*.dylib
+
+# CUDA build artifacts
+**/cuda/build/
+**/*.cu.o
+**/*.pt
+**/*.t7
+
+# Temporary files
+/temp/
+/tmp/
+*.tmp
+temp_*
+
+# C# projects
+/VideoTranslate/bin/
+/VideoTranslate/obj/
+/VideoTranslate.Tests/bin/
+/VideoTranslate.Tests/obj/
+/IndexTTSClient/bin/
+/IndexTTSClient/obj/
+*.csproj.user
+*.suo
+*.user
+
+# Python project temp
+/Audio.En2Cn/temp/
+/video.download/
+/video.project.*/
